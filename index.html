@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random Joke Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-root">
+      <header class="app-header">
+        <h1 class="app-title">Random Joke Generator</h1>
+        <p class="app-subtitle">
+          Click the button to get a fresh joke from the internet.
+        </p>
+      </header>
+
+      <main class="app-main">
+        <section class="joke-card" id="joke-card">
+          <div class="joke-status" id="joke-status">
+            <div class="spinner" aria-hidden="true"></div>
+            <span>Loading a great joke...</span>
+          </div>
+
+          <article class="joke-content" id="joke-content" aria-live="polite">
+            <!-- Joke will be injected here -->
+          </article>
+
+          <button
+            class="joke-button"
+            id="joke-button"
+            type="button"
+            aria-label="Get a new random joke"
+          >
+            Get another joke
+          </button>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <small>
+          Jokes provided by
+          <a
+            href="https://official-joke-api.appspot.com/"
+            target="_blank"
+            rel="noreferrer"
+            >Official Joke API</a
+          >.
+        </small>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
